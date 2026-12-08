@@ -7,6 +7,11 @@ Writes the houseplant's one-line review of its human caretaker to
 
 from pathlib import Path
 
+# The plant reviews like a weary regular: the window earns full marks for
+# simply showing up every morning, while its human gets docked for treating
+# watering as a guilty grand gesture instead of a habit. The joke lands
+# because the plant is not angry, just keeping score with a straight face.
+
 ENTRY = (
     "Five stars for the window, one for the man who waters me like an "
     "apology \u2014 too much, too late, then nothing for weeks."
